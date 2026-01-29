@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monivox I.A</title>
+  <link rel="stylesheet" href="css/mystyle.css">
+</head>
+<body>
+
+  <p id="salida"></p>
+    <script>
+        const dia = new Date().getDay();
+        let semana;
+        if(dia < 1) semana = "¡Lunes!"
+        else if(dia < 2) semana = "¡martes!"
+        else if(dia < 3) semana = "¡miercoles!";
+        else if(dia < 4) semana = "¡jueves!";
+        else if(dia < 5) semana = "¡viernes!";
+        else if(dia < 6) semana = "¡sabado!";
+        else if(dia < 7) semana = "¡domingo!";
+        document.getElementById('salida').innerHTML = mensaje;
+    </script>
+    
+    
+
+  <!-- Navegación principal -->
+  <nav id="main-nav" aria-label="Menú principal">
+    <ul class="nav">
+      <li>
+        <a href="index.html">Inicio</a>
+        <ul>
+          <li><a href="index.html">¿Qué es?</a></li>
+          <li><a href="index.html#requisitos">Requisitos de la app</a></li>
+          <li><a href="index.html#disponibilidad">Disponibilidad de la app</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="scan.html">Funcionalidad</a>
+        <ul>
+          <li><a href="scan.html#como-funciona">¿Cómo funciona?</a></li>
+          <li><a href="scan.html#caracteristicas">Características especiales</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="history.html">Historial de divisas</a>
+        <ul>
+          <li><a href="history.html#caracteristicas">Características de las divisas</a></li>
+          <li><a href="history.html#valor">Valor de la divisa</a></li>
+          <li><a href="history.html#destacadas">Características destacadas</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="inicioDeSesion.html">Cerrar Sesion</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Encabezado con logotipo y usuario -->
+  <header>
+    <div class="cabezera">
+      <table width = "100%">
+        <tr>
+          <td align="left">
+            <img src="image/bill-silhouette-style-icon-money-260nw-1649397604.webp" alt="Logotipo" width="25%">
+
+          </td>
+          <td align="right">
+            <img src="image/user-profile-account-or-contacts-silhouette-icon-isolated-on-white-background-free-vector.jpg" alt="usuario" width="5%">
+          </td>
+        </tr>
+      </table>
+    </div>
+    <h1>Monivox I.A para identificar dinero para personas con deficiencia visual</h1>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <section>
+      <h2>¿Qué es Monivox?</h2>
+      <p>Monivox es una aplicación móvil diseñada para personas con discapacidad visual que necesitan identificar billetes y monedas de forma autónoma, segura y multilingüe. Mediante el uso de la cámara del dispositivo y tecnologías de reconocimiento visual, la app permite detectar el valor del dinero físico y comunicarlo por voz en el idioma del usuario, sin necesidad de conexión a internet ni asistencia de terceros.</p>
+      <p>La aplicación busca mejorar la accesibilidad financiera en contextos cotidianos y en viajes internacionales, ofreciendo soporte para múltiples monedas y lenguas. Su interfaz está optimizada para lectores de pantalla, comandos por voz y uso sin visión, garantizando una experiencia inclusiva y eficiente.</p>
+      <p>Monivox representa un paso hacia la autonomía económica de personas con discapacidad visual, integrando tecnología accesible, reconocimiento inteligente y diseño centrado en el usuario.</p>
+    </section>
+
+    <article>
+      <section id="requisitos">
+        <h3>Requisitos de la app</h3>
+        <ol>
+          <li>Contar con Android 10 o superior.</li>
+          <li>Procesador de al menos 4 núcleos.</li>
+          <li>4 GB de memoria RAM o más.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h3>Verifica compatibilidad de tu dispositivo</h3>
+        <p>Completa el formulario para saber si tu dispositivo cumple con los requisitos mínimos para instalar la app.</p>
+
+        <form action="guardar.html" method="post" aria-label="Formulario de compatibilidad">
+          <label for="android">Selecciona la versión de Android:</label>
+          <select id="android" name="android" required>
+            <option value="android 10">Android 10</option>
+            <option value="android 11">Android 11</option>
+            <option value="android 12">Android 12</option>
+            <option value="android 13">Android 13</option>
+            <option value="android 14">Android 14</option>
+            <option value="android 15">Android 15</option>
+          </select>
+          <br><br>
+          <input type="submit" value="Verificar">
+        </form>
+      </section>
+
+      <section id="disponibilidad">
+        <h3>Disponibilidad de la app</h3>
+        <p>Este es un proyecto en desarrollo. Aún no hay una versión pública disponible, pero se anunciará cuando se lance una versión beta para usuarios.</p>
+      </section>
+    </article>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Ever. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial de Divisas</title>
+  <link rel="stylesheet" href="css/mystyle.css">
+</head>
+<body>
+
+    <p id="muestra"></p>
+    <script>
+        const dia = new Date().getDay();
+        let semana;
+        if(dia < 1) semana = "¡Lunes!"
+        else if(dia < 2) semana = "¡martes!"
+        else if(dia < 3) semana = "¡miercoles!";
+        else if(dia < 4) semana = "¡jueves!";
+        else if(dia < 5) semana = "¡viernes!";
+        else if(dia < 6) semana = "¡sabado!";
+        else if(dia < 7) semana = "¡domingo!";
+        document.getElementById('muestra').innerHTML = semana;
+    </script>
+
+
+  <!-- Navegación principal -->
+  <nav id="main-nav" aria-label="Menú principal">
+    <ul class="nav">
+      <li>
+        <a href="index.html">Inicio</a>
+        <ul>
+          <li><a href="index.html">¿Qué es?</a></li>
+          <li><a href="index.html#requisitos">Requisitos de la app</a></li>
+          <li><a href="index.html#disponibilidad">Disponibilidad de la app</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="scan.html">Funcionalidad</a>
+        <ul>
+          <li><a href="scan.html#como-funciona">¿Cómo funciona?</a></li>
+          <li><a href="scan.html#caracteristicas">Características especiales</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="history.html">Historial de divisas</a>
+        <ul>
+          <li><a href="#caracteristicas">Características de las divisas</a></li>
+          <li><a href="#valor">Valor de la divisa</a></li>
+          <li><a href="#destacadas">Características destacadas</a></li>
+        </ul>
+      </li>
+       <li>
+        <a href="inicioDeSesion.html">Cerrar Sesion</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Encabezado -->
+  <header>
+    <div class="cabezera">
+      <table width = "100%">
+        <tr>
+          <td align="left">
+            <img src="image/bill-silhouette-style-icon-money-260nw-1649397604.webp" alt="Logotipo" width="25%">
+
+          </td>
+          <td align="right">
+            <img src="image/user-profile-account-or-contacts-silhouette-icon-isolated-on-white-background-free-vector.jpg" alt="usuario" width="5%">
+          </td>
+        </tr>
+      </table>
+    </div>
+    <h1>Historial de reconocimientos de divisas</h1>
+    <p>Aquí puedes consultar los billetes y monedas que has identificado recientemente. El sistema guarda cada escaneo con su valor, fecha, idioma y moneda detectada, para que puedas revisar tus operaciones pasadas de forma clara y accesible.</p>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <section>
+      <h2>¿Qué encontrarás en esta sección?</h2>
+      <p>En esta sección se muestran las características del billete o moneda escaneada:</p>
+      <ul>
+        <li>Valor del billete o moneda detectada.</li>
+        <li>Fecha y hora del escaneo.</li>
+        <li>Moneda y país de origen.</li>
+        <li>Idioma en que se emitió la respuesta por voz.</li>
+        <li>Opción para repetir la lectura en voz alta.</li>
+      </ul>
+    </section>
+
+    <section id="valor">
+      <h2>Valor del billete o moneda detectada</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Valor</th>
+            <th>Billete</th>
+            <th>Moneda</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Peso Mexicano</td>
+            <td>Billete de 20 pesos</td>
+            <td>Moneda de 5 pesos</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <article id="caracteristicas">
+      <section id="destacadas">
+        <h2>Características destacadas</h2>
+        <p>Funciones clave del proyecto:</p>
+        <ul>
+          <li>Registro local sin necesidad de conexión.</li>
+          <li>Compatible con lectores de pantalla.</li>
+          <li>Orden cronológico para facilitar auditoría personal.</li>
+          <li>Posibilidad de exportar o compartir registros (en versiones futuras).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Consejos de uso</h2>
+        <p>Recomendaciones para evitar errores:</p>
+        <ul>
+          <li>Verifica si el dinero fue correctamente identificado.</li>
+          <li>Consulta el historial antes de realizar una compra o recibir cambio.</li>
+          <li>Reporta errores desde la sección de ayuda.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Ever. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

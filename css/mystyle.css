@@ -1,0 +1,363 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tipografía y fondo general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f9fc;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Encabezados */
+h1, h2, h3 {
+  color: #2c3e50;
+  background-color: #A3D9E0;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Navegación principal */
+#main-nav {
+  background-color: #86A8DB;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav{
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav > li {
+  position: relative;
+}
+
+.nav > li > a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.nav > li > a:hover {
+  background-color: #5c6bc0;
+}
+
+/* Submenús */
+.nav li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #A3D9E0;
+  min-width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.nav li:hover ul {
+  display: block;
+}
+
+.nav li ul li a {
+  color: #333;
+  padding: 10px 15px;
+  display: block;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.nav li ul li a:hover {
+  background-color: #d0eaf5;
+}
+
+/* Tabla de cabecera */
+.cabezera table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.cabezera img {
+  border-radius: 50%;
+}
+
+/* Contenido principal */
+div, section, article {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Listas ordenadas */
+ol {
+  padding-left: 20px;
+}
+
+ol li {
+  margin-bottom: 10px;
+}
+
+/* Tablas */
+table, th, td {
+  border: 1px solid #ccc;
+  border-collapse: collapse;
+}
+
+th, td {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #86A8DB;
+  color: white;
+  margin-top: 40px;
+  border-radius: 5px;
+}
+
+/* Imágenes del encabezado */
+.logo {
+  width: 180px;
+  max-width: 25%;
+  height: auto;
+}
+
+.usuario {
+  width: 60px;
+  max-width: 10%;
+  height: auto;
+}
+
+/* Responsividad adicional */
+@media (max-width: 768px) {
+  .logo {
+    width: 120px;
+  }
+
+  .usuario {
+    width: 40px;
+  }
+}
+
+.formulario-login {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button[type="submit"] {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #86A8DB;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #5c6bc0;
+}
+
+.registro-opcion {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.registro-opcion a {
+  color: #5c6bc0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.registro-opcion a:hover {
+  text-decoration: underline;
+}
+
+.formulario-registro {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button[type="submit"] {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #86A8DB;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #5c6bc0;
+}
+
+.login-opcion {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-opcion a {
+  color: #5c6bc0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-opcion a:hover {
+  text-decoration: underline;
+}
+.error-box {
+  max-width: 450px;
+  margin: 0 auto 20px auto;
+  background-color: #ffdddd;
+  color: #a33;
+  border-left: 5px solid red;
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+.error-box p {
+  margin-bottom: 5px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f5f5f5;
+}
+
+/* NAV */
+nav {
+    background:#222;
+    padding: 12px;
+}
+
+nav ul {
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a {
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover {
+    color:#00c8ff;
+}
+
+/* HEADER */
+header {
+    background:#00a2e8;
+    padding:30px;
+    text-align:center;
+    color:white;
+}
+
+/* MAIN */
+main {
+    padding:25px;
+}
+
+section {
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+.quick-options li {
+    margin:10px 0;
+}
+
+
+
+

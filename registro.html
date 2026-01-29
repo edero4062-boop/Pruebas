@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear cuenta</title>
+  <link rel="stylesheet" href="css/mystyle.css">
+</head>
+<body>
+  
+    <p id="muestra"></p>
+    <script>
+        const dia = new Date().getDay();
+        let semana;
+
+        if(dia < 0) semana = "¡Lunes!" ;
+        else if(dia < 1) semana = "¡martes!";
+        else if(dia < 2) semana = "¡miercoles!";
+        else if(dia < 3) semana = "¡jueves!";
+        else if(dia < 4) semana = "¡viernes!";
+        else if(dia < 5) semana = "¡sabado!";
+        else if(dia < 6) semana = "¡domingo!";
+        if(semana = "Lunes")  src = "image/bill-silhouette-style-icon-money-260nw-1649397604.webp" 
+        document.getElementById('muestra').innerHTML = semana;
+    </script>
+
+
+  <!-- Encabezado -->
+  <header>
+   <h1>Crear cuenta</h1>
+    <p>Completa el formulario para registrarte en Monivox I.A</p>
+  </header>
+
+  <!-- Formulario de registro -->
+  <main>
+    <section class="formulario-registro">
+      <form action="index.html" method="post" aria-label="Formulario de registro">
+        <fieldset>
+          
+          <legend>Datos personales</legend>
+
+          <form action="control.php" method="POST">
+            Nombre completo: <input type="text" name="nom"><br>
+            Correo Electronico: <input type="text" name="email"><br>
+
+            
+           
+
+          <label for="usuario">Nombre de usuario:</label>
+          <input type="text" id="usuario" name="usuario" placeholder="Nombre de usuario" required>
+
+
+          <label for="contrasena">Contraseña:</label>
+          <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña segura" required>
+
+          <label for="confirmar">Confirmar contraseña:</label>
+          <input type="password" id="confirmar" name="confirmar" placeholder="Repite la contraseña" required>
+          <label for="confirmar">Confirmar contraseña:</label>
+          <input type="password" id="confirmar" name="confirmar" placeholder="Repite la contraseña" required>
+
+          <button type="submit">Registrarse</button>
+        </fieldset>
+      </form>
+
+      <div class="login-opcion">
+        <p>¿Ya tienes cuenta?</p>
+        <a href="inicioDeSesion.html">Inicia sesión aquí</a>
+      </div>
+    </section>
+  </main>
+  
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Monivox. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
